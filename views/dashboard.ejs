@@ -1,0 +1,139 @@
+<% layout("layouts/boilerplate") %>
+
+<div class="container">
+
+  <!-- Header -->
+  <div class="header">
+    <h2>🌱 AgriAI</h2>
+    <div class="bell">🔔</div>
+  </div>
+
+  <!-- Weather Card -->
+  <div class="card">
+    <div class="card-header">
+      <h3>Weather</h3>
+      <div class="temp">32°C <span>Sunny</span></div>
+    </div>
+
+    <div class="stats">
+      <p>Rain <b>5%</b></p>
+      <p>Humidity <b>68%</b></p>
+    </div>
+
+    <div class="info blue">
+      💧 No rain expected — Water crops today
+      <small>Heat may stress crops</small>
+    </div>
+  </div>
+
+  <!-- Soil Status -->
+  <div class="card">
+    <h3>Soil Status</h3>
+
+    <div class="tag">🟡 Getting Dry</div>
+
+    <div class="stats">
+      <p>Moisture <b>Medium</b></p>
+      <p>Nutrients <b>Good</b></p>
+    </div>
+
+    <div class="info yellow">
+      ⚠️ Soil is getting dry — Irrigate today
+      <small>Current crop stage requires more moisture</small>
+    </div>
+  </div>
+
+  <!-- Alert -->
+  <div class="card alert">
+    <h3>🚨 Severe Soil Dryness Detected</h3>
+
+    <div class="info red">
+      ⚡ Action Required: Irrigate immediately for 30 minutes
+    </div>
+  </div>
+
+  <div class="container">
+
+  <h2>🌱 AgriAI</h2>
+
+  <!-- STATUS -->
+  <div class="card">
+    <div class="row">
+      <span>Moisture</span>
+      <span class="medium">Medium</span>
+    </div>
+    <div class="row">
+      <span>Nutrients</span>
+      <span class="good">Good</span>
+    </div>
+  </div>
+
+  <!-- ALERT -->
+  <div class="alert warning">
+    ⚠️ <b>Soil is getting dry → Irrigate today</b>
+    <p>Current crop stage requires more moisture</p>
+  </div>
+
+  <!-- CRITICAL ALERT -->
+  <div class="alert danger">
+    🚨 <b>Severe Soil Dryness Detected</b>
+    <p>Field B moisture levels are critically low</p>
+
+    <div class="action">
+      ⚡ Action Required: Irrigate immediately for 30 minutes
+    </div>
+  </div>
+
+  <!-- TASKS -->
+  <div class="card">
+    <div class="header">
+      Today's Tasks <span>0/4</span>
+    </div>
+
+    <div class="task">
+      <input type="checkbox">
+      Water crops (20 mins)
+      <span class="tag high">high</span>
+    </div>
+
+    <div class="task">
+      <input type="checkbox">
+      Inspect leaves for pests
+      <span class="tag medium">medium</span>
+    </div>
+
+    <div class="task">
+      <input type="checkbox">
+      Remove weeds from field B
+      <span class="tag low">low</span>
+    </div>
+
+    <div class="task">
+      <input type="checkbox">
+      Check irrigation system
+      <span class="tag medium">medium</span>
+    </div>
+  </div>
+
+  <!-- INPUT BUTTON -->
+  <button class="btn" onclick="openChat()">Give Input of Problem</button>
+
+  <!-- REPORT SECTION -->
+  <div id="reportSection" class="card hidden">
+    <h3>📊 AI Diagnosis Report</h3>
+
+    <p><b>Disease / Issue:</b> <span id="disease"></span></p>
+
+    <p><b>Cause:</b> <span id="cause"></span></p>
+
+    <p><b>Solution:</b></p>
+    <ul id="solution"></ul>
+  </div>
+
+</div>
+
+
+
+</body>
+
+</div>

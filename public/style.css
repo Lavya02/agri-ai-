@@ -1,0 +1,546 @@
+/* TOP */
+.top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.temp {
+  font-size: 28px;
+  font-weight: bold;
+}
+
+.sub {
+  color: gray;
+  margin-bottom: 10px;
+}
+
+/* ROW */
+.row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 13px;
+  margin-top: 8px;
+}
+
+/* PROGRESS */
+.progress {
+  background: #e5e7eb;
+  height: 6px;
+  border-radius: 10px;
+  margin: 6px 0;
+}
+
+.bar {
+  height: 6px;
+  border-radius: 10px;
+}
+
+.blue { background: #3b82f6; }
+.orange { background: #f97316; }
+.yellow { background: #f59e0b; }
+.green { background: #22c55e; }
+
+/* TIP */
+.tip {
+  margin-top: 12px;
+  padding: 10px;
+  border-radius: 12px;
+}
+
+.blue-bg {
+  background: #e6f0ff;
+}
+
+/* BADGE */
+.badge {
+  background: #fef3c7;
+  padding: 6px 10px;
+  border-radius: 20px;
+  display: inline-block;
+  font-size: 12px;
+  margin: 10px 0;
+}
+
+/* LABEL */
+.label {
+  display: flex;
+  justify-content: space-between;
+  font-size: 13px;
+  margin-top: 10px;
+}
+
+/* NOTE */
+.note {
+  background: #f3f4f6;
+  padding: 10px;
+  border-radius: 10px;
+  margin-top: 10px;
+  font-size: 13px;
+}
+
+/* ALERT */
+.yellow-bg {
+  background: #fef3c7;
+  padding: 12px;
+  border-radius: 12px;
+  margin-top: 10px;
+}
+
+/* DANGER */
+.danger-card {
+  background: #fee2e2;
+}
+
+.action-box {
+  background: white;
+  padding: 10px;
+  border-radius: 10px;
+  margin-top: 10px;
+}
+
+/* TASKS */
+.task {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.tag {
+  margin-left: auto;
+  padding: 4px 8px;
+  border-radius: 10px;
+  font-size: 11px;
+}
+
+.high { background: #ef4444; color: white; }
+.medium { background: #f59e0b; color: white; }
+.low { background: #22c55e; color: white; }
+
+.required {
+  color: red;
+  font-size: 12px;
+}
+
+/* INFO BOX */
+.info-box {
+  background: #e6f0ff;
+  padding: 12px;
+  border-radius: 12px;
+  margin: 10px 0;
+}
+
+/* BUTTONS */
+.btn {
+  width: 100%;
+  padding: 12px;
+  border-radius: 12px;
+  border: none;
+  color: white;
+  margin-top: 10px;
+}
+
+.btn.blue {
+  background: linear-gradient(135deg, #3b82f6, #0891b2);
+}
+
+.btn.orange {
+  background: linear-gradient(135deg, #f97316, #ef4444);
+}
+
+/* TOGGLE */
+.toggle-row {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 10px;
+}
+
+.toggle {
+  width: 40px;
+  height: 20px;
+  background: #ccc;
+  border-radius: 20px;
+}
+
+/* LINK */
+.link {
+  text-align: center;
+  color: blue;
+  font-size: 13px;
+  margin-top: 8px;
+}
+
+/* LABEL */
+.label {
+  display: flex;
+  justify-content: space-between;
+  font-size: 13px;
+  margin-top: 10px;
+}
+
+/* PROGRESS */
+.progress {
+  background: #e5e7eb;
+  height: 6px;
+  border-radius: 10px;
+}
+
+.bar {
+  height: 6px;
+  border-radius: 10px;
+}
+
+.orange { background: #f97316; }
+.yellow { background: #f59e0b; }
+.green { background: #22c55e; }
+.red { background: #ef4444; }
+
+/* NOTES */
+.note {
+  background: #fef3c7;
+  padding: 10px;
+  border-radius: 10px;
+  margin-top: 10px;
+}
+
+/* TIPS */
+.tip {
+  padding: 10px;
+  border-radius: 12px;
+  margin-top: 10px;
+}
+
+.purple-bg { background: #f3e8ff; }
+.green-bg { background: #e6f9f0; }
+
+/* DANGER */
+.danger-box {
+  background: #fee2e2;
+  padding: 12px;
+  border-radius: 12px;
+  margin-top: 10px;
+}
+
+.input-bar {
+  bottom: 60px;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 10px;
+  background: white;
+  gap: 10px;
+  margin-top: -90px;
+}
+
+input {
+  flex: 1;
+  padding: 10px;
+  border-radius: 20px;
+  border: 1px solid #ccc;
+}
+
+button {
+  background: #10b981;
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 50%;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f5f6f8;
+}
+
+/* HEADER */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 20px;
+  background: white;
+  border-bottom: 1px solid #ddd;
+}
+.logo {
+  font-weight: bold;
+}
+/* CONTAINER */
+.container {
+  max-width: 900px;
+  margin: auto;
+  padding:0px 20px;
+  padding-bottom: 120px;
+ 
+}
+/* CARD */
+.card {
+  background: white;
+  padding: 15px;
+  border-radius: 14px;
+  margin-bottom: 15px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+}
+
+/* FOOTER (EXACT UI LIKE YOUR IMAGE) */
+.footer {
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  background: white;
+  border-top: 1px solid #ddd;
+}
+
+.footer-container {
+  max-width: 900px;
+  margin: auto;
+  display: flex;
+  justify-content: space-around;
+  padding: 10px 0;
+}
+
+/* NAV ITEMS */
+.nav-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-size: 12px;
+  color: #888;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.nav-item span {
+  font-size: 18px;
+}
+
+.nav-item.active {
+  color: #10b981;
+  font-weight: 600;
+}
+
+/* CARD SPACING */
+.market-card {
+  border-radius: 18px;
+}
+
+/* TOP */
+.top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* PRICE */
+.price {
+  text-align: right;
+  font-weight: 600;
+}
+
+.price span {
+  display: block;
+  font-size: 13px;
+  margin-top: 4px;
+}
+
+.green { color: #16a34a; }
+.red { color: #dc2626; }
+
+/* PROGRESS */
+.progress {
+  background: #e5e7eb;
+  height: 6px;
+  border-radius: 10px;
+  margin: 14px 0 6px;
+}
+
+.bar {
+  height: 6px;
+  border-radius: 10px;
+}
+
+.bar.green { background: #16a34a; }
+.bar.orange { background: #f97316; }
+
+/* RANGE */
+.range {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+  color: #6b7280;
+}
+
+/* TIPS */
+.tip {
+  margin-top: 12px;
+  padding: 12px;
+  border-radius: 14px;
+  font-size: 14px;
+}
+
+.green-bg {
+  background: #e6f9f0;
+  border: 1px solid #bbf7d0;
+}
+
+.blue-bg {
+  background: #e6f0ff;
+  border: 1px solid #bfdbfe;
+}
+
+/* MANDI */
+.mandi-card {
+  background: #f3e8ff;
+  border-radius: 16px;
+}
+
+.mandi-row {
+  font-size: 14px;
+}
+
+.mandi-sub {
+  font-size: 13px;
+  color: #6b7280;
+  margin-top: 4px;
+}
+
+.mandi-price {
+  color: #7c3aed;
+  margin-top: 6px;
+  font-weight: 500;
+}
+
+/* BUTTONS */
+.actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 10px;
+}
+
+.btn {
+  flex: 1;
+  padding: 14px;
+  border: none;
+  border-radius: 14px;
+  color: white;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.btn.green {
+  background: linear-gradient(135deg, #22c55e, #16a34a);
+}
+
+.btn.blue {
+  background: linear-gradient(135deg, #3b82f6, #0891b2);
+}
+
+/* PROFILE HEADER */
+.profile-card {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.avatar {
+  width: 65px;
+  height: 65px;
+  background: #22c55e;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 26px;
+}
+
+/* ITEMS */
+.item {
+  display: flex;
+  justify-content: space-between;
+  margin: 12px 0;
+  font-size: 14px;
+}
+
+/* CIRCLES */
+.circles {
+  display: flex;
+  justify-content: space-between;
+  margin: 20px 0;
+}
+
+.circle {
+  width: 85px;
+  height: 85px;
+  border-radius: 50%;
+  border: 6px solid;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.circle span {
+  font-weight: bold;
+}
+
+.circle p {
+  font-size: 11px;
+  text-align: center;
+}
+
+/* COLORS */
+.blue {
+  border-color: #3b82f6;
+}
+
+.green {
+  border-color: #22c55e;
+}
+
+.orange {
+  border-color: #f97316;
+}
+
+/* BARS */
+.bar-block {
+  margin: 12px 0;
+}
+
+.label {
+  display: flex;
+  justify-content: space-between;
+  font-size: 13px;
+  margin-bottom: 5px;
+}
+
+.progress {
+  background: #e5e7eb;
+  height: 6px;
+  border-radius: 10px;
+}
+
+.progress div {
+  height: 6px;
+  background: #22c55e;
+  border-radius: 10px;
+}
+
+.progress.blue div {
+  background: #3b82f6;
+}
+
+.progress.orange div {
+  background: #f97316;
+}
+
+/* SETTINGS */
+.setting {
+  display: flex;
+  justify-content: space-between;
+  margin: 12px 0;
+  font-size: 14px;
+}

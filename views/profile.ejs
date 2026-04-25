@@ -1,0 +1,116 @@
+<% layout("layouts/boilerplate") %>
+
+
+<div class="header">
+  <div class="logo">🌱 AgriAI</div>
+  <div>🔊 🔔</div>
+</div>
+
+<div class="container">
+
+  <!-- PROFILE -->
+  <div class="profile-card">
+    <div class="avatar">👤</div>
+    <div>
+      <h2>John Farmer</h2>
+      <p>john.farmer@email.com</p>
+    </div>
+  </div>
+
+  <!-- FARM DETAILS -->
+  <div class="card">
+    <h3>Farm Details</h3>
+
+    <div class="item">
+      <span>📍 Location</span>
+      <span>Green Valley Farm</span>
+    </div>
+
+    <div class="item">
+      <span>🌱 Farm Size</span>
+      <span>50 acres</span>
+    </div>
+
+    <div class="item">
+      <span>📅 Member Since</span>
+      <span>Jan 2024</span>
+    </div>
+  </div>
+
+  <!-- PERFORMANCE -->
+  <div class="card">
+    <h3>Performance Stats</h3>
+
+    <div class="circles">
+
+      <div class="circle blue">
+        <span>78%</span>
+        <p>Water Saved</p>
+      </div>
+
+      <div class="circle green">
+        <span>85%</span>
+        <p>Yield</p>
+      </div>
+
+      <div class="circle orange">
+        <span>92%</span>
+        <p>Efficiency</p>
+      </div>
+
+    </div>
+
+    <!-- BARS -->
+    <div class="bar-block">
+      <div class="label">Crop Health <span>85%</span></div>
+      <div class="progress"><div style="width:85%"></div></div>
+    </div>
+
+    <div class="bar-block">
+      <div class="label">Resource Usage <span>72%</span></div>
+      <div class="progress blue"><div style="width:72%"></div></div>
+    </div>
+
+    <div class="bar-block">
+      <div class="label">Sustainability <span>88%</span></div>
+      <div class="progress orange"><div style="width:88%"></div></div>
+    </div>
+
+  </div>
+
+  <!-- SETTINGS -->
+  <div class="card">
+    <h3>Settings</h3>
+
+    <div class="setting">
+      <span>🔔 Notifications</span>
+      <span>Enabled</span>
+    </div>
+
+    <div class="setting">
+      <span>🌐 Language</span>
+      <span>English</span>
+    </div>
+
+    <div class="setting">
+      <span>⚙️ Preferences</span>
+      <span>Configure</span>
+    </div>
+
+  </div>
+
+</div>
+
+<footer class="footer">
+  <div class="footer-container">
+
+    <div class="nav-item" onclick="goTo('index.html')">🏠<p>Dashboard</p></div>
+    <div class="nav-item" onclick="goTo('farm.html')">🌱<p>Farm</p></div>
+    <div class="nav-item" onclick="goTo('market.html')">💲<p>Market</p></div>
+    <div class="nav-item" onclick="goTo('ai.html')">🤖<p>AI</p></div>
+    <div class="nav-item" onclick="goTo('profile.html')">👤<p>Profile</p></div>
+
+  </div>
+</footer>
+
+<script src="js/script.js"></script>

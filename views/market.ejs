@@ -1,0 +1,129 @@
+<% layout("layouts/boilerplate") %>
+ 
+<div class="header">
+  <div class="logo">🌱 AgriAI</div>
+  <div>🔊 🔔</div>
+</div>
+
+<div class="container">
+
+  <!-- WHEAT -->
+  <div class="card market-card">
+
+    <div class="top">
+      <div>
+        <h3>Wheat</h3>
+        <p>Market Price</p>
+      </div>
+
+      <div class="price green">
+        ₹2,450
+        <span>↗ +12%</span>
+      </div>
+    </div>
+
+    <div class="progress">
+      <div class="bar green" style="width:85%"></div>
+    </div>
+
+    <div class="range">
+      <span>Low</span>
+      <span>High</span>
+    </div>
+
+    <div class="tip green-bg">
+      <b>Prices are high today → Sell now 📈</b>
+      <p>Best time to maximize profit</p>
+    </div>
+
+  </div>
+
+  <!-- RICE -->
+  <div class="card market-card">
+
+    <div class="top">
+      <div>
+        <h3>Rice</h3>
+        <p>Market Price</p>
+      </div>
+
+      <div class="price red">
+        ₹3,200
+        <span>↘ -3%</span>
+      </div>
+    </div>
+
+    <div class="progress">
+      <div class="bar orange" style="width:50%"></div>
+    </div>
+
+    <div class="range">
+      <span>Low</span>
+      <span>High</span>
+    </div>
+
+    <div class="tip blue-bg">
+      <b>Prices expected to rise → Hold for 2 days 📊</b>
+      <p>Wait for better rates</p>
+    </div>
+
+  </div>
+
+  <!-- MANDI CARD -->
+  <div class="card mandi-card">
+
+    <div class="mandi-row">
+      📍 <b>Best price available at nearby mandi</b>
+    </div>
+
+    <div class="mandi-sub">
+      Rajpura Mandi · 12 km away
+    </div>
+
+    <div class="mandi-price">
+      ₹2,650 per quintal (₹200 higher)
+    </div>
+
+  </div>
+
+  <!-- ACTION BUTTONS -->
+  <div class="actions">
+    <button class="btn green">🔍 Find Buyer</button>
+    <button class="btn blue">🧺 Nearby Markets</button>
+  </div>
+
+</div>
+
+<!-- FOOTER NAV -->
+<footer class="footer">
+  <div class="footer-container">
+
+    <div class="nav-item" onclick="goTo('index.html')">
+      <span>🏠</span>
+      <p>Dashboard</p>
+    </div>
+
+    <div class="nav-item" onclick="goTo('ai.html')">
+      <span>🌱</span>
+      <p>Farm</p>
+    </div>
+
+    <div class="nav-item active">
+      <span>💲</span>
+      <p>Market</p>
+    </div>
+
+    <div class="nav-item" onclick="goTo('ai.html')">
+      <span>🤖</span>
+      <p>AI</p>
+    </div>
+
+    <div class="nav-item" onclick="goTo('profile.html')">
+      <span>👤</span>
+      <p>Profile</p>
+    </div>
+
+  </div>
+</footer>
+
+<script src="js/script.js"></script>

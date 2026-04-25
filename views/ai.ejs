@@ -1,0 +1,59 @@
+<% layout("layouts/boilerplate") %>
+<!-- MAIN -->
+<div class="container">
+
+  <h2 class = "ai-text">AI Assistant</h2>
+  <p class="subtitle">Get instant farming guidance</p>
+
+  <!-- CHAT AREA -->
+  <div id="chatBox" class="chat-box">
+
+    <div class="message bot">
+      🤖 Hello! I'm your AI farming assistant. Describe your problem or upload an image, and I'll help you find a solution.
+    </div>
+
+  </div>
+
+</div>
+
+<!-- INPUT BAR -->
+<div class="input-bar">
+
+  <input id="userInput" type="text" placeholder="Describe your problem or upload an image">
+
+  <button onclick="uploadImage()">🖼️</button>
+  <button onclick="voiceInput()">🎤</button>
+  <button onclick="sendMessage()">➤</button>
+
+</div>
+<script>
+async function sendMessage() {
+  const input = document.getElementById("userInput");
+  const message = input.value;
+
+  if (!message) return;
+
+  const chatBox = document.getElementById("chatBox");
+
+  // show user message
+  chatBox.innerHTML += `<div class="message user">${message}</div>`;
+
+  input.value = "";
+
+  // send to backend
+  const res = await fetch("/ask-ai", {
+    method: "POST",
+    headers: {
+      "Content-Type": "application/json"
+    },
+    body: JSON.stringify({ message })
+  });
+
+  const data = await res.json();
+
+  // show AI reply
+  chatBox.innerHTML += `<div class="message bot">${data.reply}</div>`;
+
+  chatBox.scrollTop = chatBox.scrollHeight;
+}
+</script>

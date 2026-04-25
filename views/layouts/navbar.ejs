@@ -1,0 +1,50 @@
+<style>
+  .btn-search{
+    background-color:#1a73e8; 
+    color:#fff
+  }
+  .btn-search i{
+    display: inline;
+    margin-right:0.5rem;
+  }
+  .nav-link i{
+    font-size:23px;
+    color:  #1a73e8;    
+    background-color: whitesmoke;   /* light blue background */
+    padding: 15px;
+    width: 20px;
+    height: 20px; 
+    
+    display: flex; /* display flex make alignment move in vertical or horizontle direction */
+    align-items: center;
+    justify-content: center;
+       /* creates space for circle */
+    border-radius: 50%;          /* 🔥 makes it perfectly round */
+}
+</style>
+
+<nav class="navbar navbar-expand-md bg-body-light border-bottom sticky-top">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="/"><i class="fa-solid fa-tractor"></i></a> 
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavAltMarkup" aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+      <div class="navbar-nav">
+      </div>
+      <div class = ms-auto>
+        <form class="d-flex" role="search">
+        <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
+        <button class="btn btn-search" type="submit"><i class="fa-solid fa-magnifying-glass"></i>Search</button>
+      </form>
+      </div>
+      <div class="navbar-nav ms-auto">
+        
+         <a class="nav-link"  href="/listings/new"><i class="fa-solid fa-user fa-lg"></i></a>  
+        <a class="nav-link " href="/signup"><b>Sign-up</b></a>
+        <a class="nav-link" href="/login"><b>Login</b></a>
+        <a class="nav-link" href="/logout"><b>logout</b></a>        
+      </div>
+    </div>
+  </div>
+</nav>
